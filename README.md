@@ -34,7 +34,7 @@ Webpages and web apps, custom software and integrations, and AI agents and autom
 
 ## Tech
 
-Three.js, GSAP, Tailwind CSS and Vite. Deployed to GitHub Pages from `master`.
+Lightweight HTML, CSS and JavaScript. No heavy frameworks.
 
 ## Development
 
