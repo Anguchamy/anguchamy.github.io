@@ -197,7 +197,7 @@ revealElements.forEach((el) => revealObserver.observe(el));
 // ═══════════════════════════════════════════════════════════════════════════
 // NAV DOTS ACTIVE STATE
 // ═══════════════════════════════════════════════════════════════════════════
-const sections = ['hero', 'about', 'projects', 'experience', 'skills', 'contact'];
+const sections = ['hero', 'about', 'projects', 'services', 'experience', 'skills', 'contact'];
 const navDots = document.querySelectorAll('.nav-dot');
 
 lenis.on('scroll', ({ scroll }) => {
@@ -219,11 +219,7 @@ lenis.on('scroll', ({ scroll }) => {
 // TYPED TEXT ANIMATION
 // ═══════════════════════════════════════════════════════════════════════════
 const roles = [
-  'Generative AI Platforms',
-  'Agentic AI Systems',
-  'LangChain + LangGraph',
-  'Distributed Systems',
-  'Enterprise Infrastructure',
+  'Forward Deployed AI Solutions', 'AI Agents & Automation', 'AI Integration & Automation', 'LangChain + LangGraph', 'Generative AI Platforms',
 ];
 
 const typedElement = document.getElementById('typed-role');
@@ -264,7 +260,7 @@ setTimeout(typeRole, 1500);
 // Hero entrance animation
 gsap.from('.hero-badge', {
   opacity: 0,
-  y: 30,
+      y: 30,
   duration: 1,
   delay: 0.3,
   ease: 'power3.out',
